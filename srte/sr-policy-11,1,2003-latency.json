@@ -11,7 +11,9 @@
           ],
           "tail-end": "192.168.1.1",
           "color": 2003,
-          "performance-measurement" : {} ,
+          "performance-measurement" : {
+            "delay-measurement" : {}
+          } ,
           "path": [
             {
               "preference": 101,
