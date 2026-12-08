@@ -1,0 +1,9 @@
+{
+   "nsoYangPathsToInclude":[
+      "l2vpn-ntw:l2vpn-ntw/cisco-l2vpn-ntw:y-1731-profile",
+      "/cisco-pm-fp:pm/svc-profiles",
+      "/cisco-pm-fp:pm/pm-profiles",
+      "/ietf-nss:network-slice-services/slo-sle-templates/slo-sle-template",
+      "/ietf-nss:network-slice-services/slice-service"
+   ]
+}

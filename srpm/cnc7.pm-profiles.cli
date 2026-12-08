@@ -1,0 +1,10 @@
+pm pm-profiles delay-profile sr-policy profile sr-policy-delay-profile1
+ probe protocol   twamp-light
+ probe measurement-mode two-way
+ advertisement periodic
+!
+pm pm-profiles delay-profile endpoint profile endpoint-profile1
+ probe protocol   twamp-light
+ probe measurement-mode two-way
+ advertisement periodic
+!

@@ -1,0 +1,23 @@
+{
+  "ietf-l2vpn-ntw:l2vpn-ntw": {
+    "cisco-l2vpn-ntw:y-1731-profile": [
+      {
+        "name": "Delay",
+        "type": "delay",
+        "delay-params": {
+          "statistic": [
+            {
+              "type": "delay-two-way"
+            },
+            {
+              "type": "jitter-two-way"
+            }
+          ]
+        },
+        "bucket-details": {
+          "bucket-archive": 3
+        }
+      }
+    ]
+  }
+}

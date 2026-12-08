@@ -1,0 +1,31 @@
+{
+  "cisco-pm-fp:pm": {
+    "svc-profiles": [
+      {
+        "name": "sr-policy-delay-profile1",
+        "performance-measurement": {
+          "delay-profile": {
+            "sr-policy": {
+              "profile": [
+                {
+                  "name": "sr-policy-delay-profile1"
+                }
+              ]
+            }
+          }
+        },
+        "devices": [
+          {
+            "name": "node-3"
+          },
+          {
+            "name": "node-4"
+          },
+          {
+            "name": "node-5"
+          }
+        ]
+      }
+    ]
+  }
+}

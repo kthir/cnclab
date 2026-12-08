@@ -1,0 +1,23 @@
+{
+  "ietf-l2vpn-ntw:l2vpn-ntw": {
+    "cisco-l2vpn-ntw:y-1731-profile": [
+      {
+        "name": "test-loss",
+        "type": "synthetic-loss",
+        "loss-params": {
+          "statistic": [
+            {
+              "type": "loss-sd"
+            },
+            {
+              "type": "loss-ds"
+            }
+          ]
+        },
+        "bucket-details": {
+          "bucket-archive": 3
+        }
+      }
+    ]
+  }
+}

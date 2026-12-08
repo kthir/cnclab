@@ -1,0 +1,19 @@
+<config xmlns="http://tail-f.com/ns/config/1.0">
+  <l2vpn-ntw xmlns="urn:ietf:params:xml:ns:yang:ietf-l2vpn-ntw">
+    <y-1731-profile xmlns="http://cisco.com/ns/nso/fp/examples/cisco-l2vpn-ntw">
+      <name>Delay</name>
+      <type>delay</type>
+      <delay-params>
+        <statistic>
+          <type>delay-two-way</type>
+        </statistic>
+        <statistic>
+          <type>jitter-two-way</type>
+        </statistic>
+      </delay-params>
+      <bucket-details>
+        <bucket-archive>3</bucket-archive>
+      </bucket-details>
+    </y-1731-profile>
+  </l2vpn-ntw>
+</config>
