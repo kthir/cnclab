@@ -68,7 +68,9 @@ fi
 
 getcwtoken
 
-echo $token > /tmp/${USER}.${CWIP}.token
+touch ~/.{CWIP}.token
+chmod a-rx ~/.{CWIP}.token
+echo $token > ~/.${CWIP}.token
 
 exit
 
