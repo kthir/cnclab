@@ -1,0 +1,28 @@
+{
+  "cisco-sr-te-cfp:sr-te": {
+    "cisco-sr-te-cfp-sr-policies:policies": {
+      "policy": [
+        {
+          "name": "srte_c_2003_ep_192.168.1.1",
+          "head-end": [
+            {
+              "name": "R11"
+            }
+          ],
+          "tail-end": "192.168.1.1",
+          "color": 2003,
+          "performance-measurement" : {} ,
+          "path": [
+            {
+              "preference": 101,
+              "dynamic": {
+                "pce": {},
+                "metric-type": "latency"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
