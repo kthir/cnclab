@@ -68,7 +68,7 @@ fi
 
 getcwtoken
 
-echo $token > .${CWIP}.token
+echo $token > /tmp/${USER}.${CWIP}.token
 
 exit
 
