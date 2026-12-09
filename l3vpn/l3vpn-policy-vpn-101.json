@@ -1,0 +1,30 @@
+{
+  "cisco-l3vpn-routing-policy:l3vpn-routing-policy": {
+    "policy-definitions": {
+      "policy-definition": [
+        {
+          "name": "VPN-101-POLICY",
+          "statements": {
+            "statement": [
+              {
+                "name": "stmnt1",
+                "conditions": {
+                  "match-dest-prefix-set": {
+                    "prefix-set": "vpn-101-color-4003-prefixes"
+                  }
+                },
+                "actions": {
+                  "bgp-actions": {
+                    "set-ext-community": {
+                      "ext-community-set-ref": "EXTCOMM-SET-4003"
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

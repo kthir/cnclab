@@ -1,0 +1,30 @@
+{
+  "cisco-l3vpn-routing-policy:l3vpn-routing-policy": {
+    "defined-sets": {
+      "prefix-sets": {
+        "dest-prefix-set": [
+          {
+            "name": "vpn-101-color-4003-prefixes",
+            "mode": "ipv4",
+            "prefixes": {
+              "prefix-list": [
+                {
+                  "ip-prefix": "30.1.1.0/24"
+                },
+                {
+                  "ip-prefix": "30.1.2.0/24"
+                },
+                {
+                  "ip-prefix": "30.1.3.0/24"
+                },
+                {
+                  "ip-prefix": "30.1.11.0/24"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

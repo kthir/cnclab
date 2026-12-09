@@ -1,0 +1,322 @@
+{
+  "ietf-l3vpn-ntw:l3vpn-ntw": {
+    "vpn-services": {
+      "vpn-service": [
+        {
+          "vpn-id": "vpn-101",
+          "vpn-service-topology": "ietf-vpn-common:any-to-any",
+          "vpn-instance-profiles": {
+            "vpn-instance-profile": [
+              {
+                "profile-id": "default"
+              }
+            ]
+          },
+          "vpn-nodes": {
+            "vpn-node": [
+              {
+                "vpn-node-id": "R1",
+                "active-vpn-instance-profiles": {
+                  "vpn-instance-profile": [
+                    {
+                      "profile-id": "default",
+                      "address-family": [
+                        {
+                          "address-family": "ietf-vpn-common:ipv4",
+                          "vpn-targets": {
+                            "vpn-policies": {
+                              "export-policy": "VPN-101-POLICY"
+                            }
+                          }
+                        },
+                        {
+                          "address-family": "ietf-vpn-common:ipv6",
+                          "vpn-targets": {
+                            "vpn-policies": {
+                              "export-policy": "VPN-101-POLICY"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "vpn-network-accesses": {
+                  "vpn-network-access": [
+                    {
+                      "id": "3-ac3",
+                      "interface-id": "TenGigE0/0/0/24",
+                      "connection": {
+                        "encapsulation": {
+                          "type": "ietf-vpn-common:dot1q",
+                          "dot1q": {
+                            "cvlan-id": 101
+                          }
+                        }
+                      },
+                      "ip-connection": {
+                        "ipv4": {
+                          "local-address": "30.1.1.1",
+                          "prefix-length": 24
+                        }
+                      },
+                      "routing-protocols": {
+                        "routing-protocol": [
+                          {
+                            "id": "0",
+                            "type": "ietf-vpn-common:bgp-routing",
+                            "bgp": {
+                              "peer-as": 65003,
+                              "address-family": "ipv4",
+                              "neighbor": [
+                                "30.1.1.2"
+                              ],
+                              "redistribute-connected": [
+                                {
+                                  "address-family": "ietf-vpn-common:ipv4",
+                                  "enable": true
+                                }
+                              ],
+                              "cisco-l3vpn-ntw:mpls-deactivation": false
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "vpn-node-id": "R2",
+                "active-vpn-instance-profiles": {
+                  "vpn-instance-profile": [
+                    {
+                      "profile-id": "default",
+                      "address-family": [
+                        {
+                          "address-family": "ietf-vpn-common:ipv4",
+                          "vpn-targets": {
+                            "vpn-policies": {
+                              "export-policy": "VPN-101-POLICY"
+                            }
+                          }
+                        },
+                        {
+                          "address-family": "ietf-vpn-common:ipv6",
+                          "vpn-targets": {
+                            "vpn-policies": {
+                              "export-policy": "VPN-101-POLICY"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "vpn-network-accesses": {
+                  "vpn-network-access": [
+                    {
+                      "id": "2-ac2",
+                      "interface-id": "TenGigE0/0/0/24",
+                      "connection": {
+                        "encapsulation": {
+                          "type": "ietf-vpn-common:dot1q",
+                          "dot1q": {
+                            "cvlan-id": 101
+                          }
+                        }
+                      },
+                      "ip-connection": {
+                        "ipv4": {
+                          "local-address": "30.1.2.1",
+                          "prefix-length": 24
+                        }
+                      },
+                      "routing-protocols": {
+                        "routing-protocol": [
+                          {
+                            "id": "0",
+                            "type": "ietf-vpn-common:bgp-routing",
+                            "bgp": {
+                              "peer-as": 65003,
+                              "address-family": "ipv4",
+                              "neighbor": [
+                                "30.1.2.2"
+                              ],
+                              "redistribute-connected": [
+                                {
+                                  "address-family": "ietf-vpn-common:ipv4",
+                                  "enable": true
+                                }
+                              ],
+                              "cisco-l3vpn-ntw:mpls-deactivation": false
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "vpn-node-id": "R10",
+                "active-vpn-instance-profiles": {
+                  "vpn-instance-profile": [
+                    {
+                      "profile-id": "default",
+                      "address-family": [
+                        {
+                          "address-family": "ietf-vpn-common:ipv4",
+                          "vpn-targets": {
+                            "vpn-policies": {
+                              "export-policy": "VPN-101-POLICY"
+                            }
+                          }
+                        },
+                        {
+                          "address-family": "ietf-vpn-common:ipv6",
+                          "vpn-targets": {
+                            "vpn-policies": {
+                              "export-policy": "VPN-101-POLICY"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "vpn-network-accesses": {
+                  "vpn-network-access": [
+                    {
+                      "id": "1-ac1",
+                      "interface-id": "TenGigE0/0/0/0",
+                      "connection": {
+                        "encapsulation": {
+                          "type": "ietf-vpn-common:dot1q",
+                          "dot1q": {
+                            "cvlan-id": 101
+                          }
+                        }
+                      },
+                      "ip-connection": {
+                        "ipv4": {
+                          "local-address": "30.1.10.1",
+                          "prefix-length": 24
+                        }
+                      },
+                      "routing-protocols": {
+                        "routing-protocol": [
+                          {
+                            "id": "0",
+                            "type": "ietf-vpn-common:bgp-routing",
+                            "bgp": {
+                              "peer-as": 65003,
+                              "address-family": "ipv4",
+                              "neighbor": [
+                                "30.1.10.2"
+                              ],
+                              "redistribute-connected": [
+                                {
+                                  "address-family": "ietf-vpn-common:ipv4",
+                                  "enable": true
+                                }
+                              ],
+                              "cisco-l3vpn-ntw:mpls-deactivation": false
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "vpn-node-id": "R11",
+                "active-vpn-instance-profiles": {
+                  "vpn-instance-profile": [
+                    {
+                      "profile-id": "default",
+                      "address-family": [
+                        {
+                          "address-family": "ietf-vpn-common:ipv4",
+                          "vpn-targets": {
+                            "vpn-policies": {
+                              "export-policy": "VPN-101-POLICY"
+                            }
+                          }
+                        },
+                        {
+                          "address-family": "ietf-vpn-common:ipv6",
+                          "vpn-targets": {
+                            "vpn-policies": {
+                              "export-policy": "VPN-101-POLICY"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                "vpn-network-accesses": {
+                  "vpn-network-access": [
+                    {
+                      "id": "1-ac1",
+                      "interface-id": "TenGigE0/0/0/24",
+                      "connection": {
+                        "encapsulation": {
+                          "type": "ietf-vpn-common:dot1q",
+                          "dot1q": {
+                            "cvlan-id": 101
+                          }
+                        }
+                      },
+                      "ip-connection": {
+                        "ipv4": {
+                          "local-address": "30.1.11.1",
+                          "prefix-length": 24
+                        }
+                      },
+                      "routing-protocols": {
+                        "routing-protocol": [
+                          {
+                            "id": "0",
+                            "type": "ietf-vpn-common:bgp-routing",
+                            "bgp": {
+                              "peer-as": 65003,
+                              "address-family": "ipv4",
+                              "neighbor": [
+                                "30.1.11.2"
+                              ],
+                              "redistribute-connected": [
+                                {
+                                  "address-family": "ietf-vpn-common:ipv4",
+                                  "enable": true
+                                }
+                              ],
+                              "cisco-l3vpn-ntw:mpls-deactivation": false
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "cisco-l3vpn-ntw:service-assurance": {
+            "monitoring-state": "disable",
+            "preservation": "remove",
+            "profile-name": "Gold_L3VPN_ConfigProfile system",
+            "rule-name": "Rule-L3VPN-NM system"
+          },
+          "cisco-l3vpn-ntw:vpn-target": {
+            "auto-hub-rt": [
+              null
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
