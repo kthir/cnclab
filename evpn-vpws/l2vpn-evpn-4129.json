@@ -1,0 +1,85 @@
+{
+  "ietf-l2vpn-ntw:l2vpn-ntw": {
+    "vpn-services": {
+      "vpn-service": [
+        {
+          "vpn-id": "l2vpn-evpn-4129",
+          "vpn-type": "ietf-vpn-common:vpws-evpn",
+          "vpn-nodes": {
+            "vpn-node": [
+              {
+                "vpn-node-id": "R1",
+                "vpn-network-accesses": {
+                  "vpn-network-access": [
+                    {
+                      "id": "1",
+                      "interface-id": "TenGigE0/0/0/24",
+                      "connection": {
+                        "encapsulation": {
+                          "encap-type": "ietf-vpn-common:dot1q",
+                          "dot1q": {
+                            "cvlan-id": 2129
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "cisco-l2vpn-ntw:te-service-mapping": {
+                  "te-mapping": {
+                    "odn": {
+                      "route-policy": [
+                        "l2vpn-policy-evpn-4129"
+                      ],
+                      "attach-point": {
+                        "parent-rr-route-policy": "SET_COLOR_EVPN_VPWS"
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "vpn-node-id": "R11",
+                "vpn-network-accesses": {
+                  "vpn-network-access": [
+                    {
+                      "id": "2",
+                      "interface-id": "TenGigE0/0/0/24",
+                      "connection": {
+                        "encapsulation": {
+                          "encap-type": "ietf-vpn-common:dot1q",
+                          "dot1q": {
+                            "cvlan-id": 2129
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                "cisco-l2vpn-ntw:te-service-mapping": {
+                  "te-mapping": {
+                    "odn": {
+                      "route-policy": [
+                        "l2vpn-policy-evpn-4129"
+                      ],
+                      "attach-point": {
+                        "parent-rr-route-policy": "SET_COLOR_EVPN_VPWS"
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "cisco-l2vpn-ntw:evi-id": 4129,
+          "cisco-l2vpn-ntw:auto-evi-source": [
+            null
+          ],
+          "cisco-l2vpn-ntw:auto-evi-target": [
+            null
+          ]
+        }
+      ]
+    }
+  }
+}
