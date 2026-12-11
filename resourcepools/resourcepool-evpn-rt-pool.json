@@ -1,0 +1,13 @@
+{
+  "resource-allocator:resource-pools": {
+    "id-allocator:id-pool": [
+      {
+        "name": "evpn-rt-pool",
+        "range": {
+          "start": 10001,
+          "end": 20000
+        }
+      }
+    ]
+  }
+}

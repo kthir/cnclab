@@ -1,0 +1,17 @@
+{
+  "cisco-l2vpn-routing-policy:l2vpn-routing-policy": {
+    "defined-sets": {
+      "rd-sets": {
+        "rd-set": [
+          {
+            "name": "map-rd-to-color-4130",
+            "rd": [
+              "192.168.1.2:4130",
+              "192.168.1.12:4130"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

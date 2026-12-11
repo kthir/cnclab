@@ -1,0 +1,13 @@
+{
+  "resource-allocator:resource-pools": {
+    "id-allocator:id-pool": [
+      {
+        "name": "sman-id-pool",
+        "range": {
+          "start": 1,
+          "end": 65535
+        }
+      }
+    ]
+  }
+}

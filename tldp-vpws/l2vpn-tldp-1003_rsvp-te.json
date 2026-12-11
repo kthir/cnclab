@@ -8,13 +8,13 @@
           "vpn-nodes": {
             "vpn-node": [
               {
-                "vpn-node-id": "node-4",
+                "vpn-node-id": "R1",
                 "signaling-option": {
                   "ldp-or-l2tp": {
                     "pw-peer-list": [
                       {
-                        "vc-id": 1003,
-                        "peer-addr": "198.19.1.5"
+                        "peer-addr": "192.168.1.11",
+                        "vc-id": 1003
                       }
                     ]
                   }
@@ -23,15 +23,15 @@
                   "vpn-network-access": [
                     {
                       "id": "1",
+                      "interface-id": "TenGigE0/0/0/24",
                       "connection": {
                         "encapsulation": {
+                          "encap-type": "ietf-vpn-common:dot1q",
                           "dot1q": {
                             "cvlan-id": 1003
-                          },
-                          "encap-type": "ietf-vpn-common:dot1q"
+                          }
                         }
                       },
-                      "interface-id": "TenGigE0/0/0/19",
                       "ethernet-service-oam": {
                         "y-1731": [
                           {
@@ -78,8 +78,8 @@
                   "ldp-or-l2tp": {
                     "pw-peer-list": [
                       {
-                        "vc-id": 1003,
-                        "peer-addr": "198.19.1.4"
+                        "peer-addr": "192.168.1.1",
+                        "vc-id": 1003
                       }
                     ]
                   }
@@ -88,15 +88,15 @@
                   "vpn-network-access": [
                     {
                       "id": "2",
+                      "interface-id": "TenGigE0/0/0/24",
                       "connection": {
                         "encapsulation": {
+                          "encap-type": "ietf-vpn-common:dot1q",
                           "dot1q": {
                             "cvlan-id": 1003
-                          },
-                          "encap-type": "ietf-vpn-common:dot1q"
+                          }
                         }
                       },
-                      "interface-id": "TenGigE0/0/0/30",
                       "ethernet-service-oam": {
                         "y-1731": [
                           {

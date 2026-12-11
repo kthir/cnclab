@@ -1,0 +1,13 @@
+{
+  "resource-allocator:resource-pools": {
+    "id-allocator:id-pool": [
+      {
+        "name": "ietf-l3vpn-ntw-rt-pool",
+        "range": {
+          "start": 1,
+          "end": 4294967295
+        }
+      }
+    ]
+  }
+}

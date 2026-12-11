@@ -1,0 +1,13 @@
+{
+  "resource-allocator:resource-pools": {
+    "id-allocator:id-pool": [
+      {
+        "name": "mep-id-pool",
+        "range": {
+          "start": 1,
+          "end": 8191
+        }
+      }
+    ]
+  }
+}
